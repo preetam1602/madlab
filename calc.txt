@@ -1,0 +1,483 @@
+XML CODE - activity_main.xml
+
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CALCULATOR"
+        android:textColor="#E64A19"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.023" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Result"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.098"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.145" />
+
+    <EditText
+        android:id="@+id/ET_Result"
+        android:layout_width="227dp"
+        android:layout_height="111dp"
+        android:hint="Enter Number"
+        android:inputType="numberDecimal|numberSigned"
+        android:focusable="false"
+        android:cursorVisible="false"
+        android:gravity="end|center_vertical"
+        android:textSize="28sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.831"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.112" />
+
+    <Button
+        android:id="@+id/btn_divide"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="/"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.32" />
+
+    <Button
+        android:id="@+id/btn_eql"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="="
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.32" />
+
+    <Button
+        android:id="@+id/btn_plus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.428" />
+
+    <Button
+        android:id="@+id/btn_minus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="-"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.428" />
+
+    <Button
+        android:id="@+id/btn_multi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="*"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.428" />
+
+    <Button
+        android:id="@+id/btn_seven"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.543" />
+
+    <Button
+        android:id="@+id/btn_eight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.543" />
+
+    <Button
+        android:id="@+id/btn_nine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="9"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.543" />
+
+    <Button
+        android:id="@+id/btn_one"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="1"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.661" />
+
+    <Button
+        android:id="@+id/btn_two"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.661" />
+
+    <Button
+        android:id="@+id/btn_three"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.661" />
+
+    <Button
+        android:id="@+id/btn_four"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.777" />
+
+    <Button
+        android:id="@+id/btn_five"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.777" />
+
+    <Button
+        android:id="@+id/btn_six"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="6"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.777" />
+
+    <Button
+        android:id="@+id/btn_zero"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.157"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.89" />
+
+    <Button
+        android:id="@+id/btn_dot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="."
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.89" />
+
+    <Button
+        android:id="@+id/btn_clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="C"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.869"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.89" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+JAVA CODE - MainActivity.java
+
+
+package com.example.myapplication6;
+
+import android.os.Bundle;
+import android.widget.Button;
+import android.widget.EditText;
+import androidx.appcompat.app.AppCompatActivity;
+
+public class MainActivity extends AppCompatActivity {
+
+    Button b1, b2, b3, b4, b5, b6, b7, b8, b9, b0;
+    Button bdot, bcl, bplus, bminus, bmulti, bdiv, beql;
+
+    EditText ET_Result;
+
+    float v1, v2;
+    boolean add = false;
+    boolean sub = false;
+    boolean multi = false;
+    boolean div = false;
+    boolean newInput = false;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        b1 = findViewById(R.id.btn_one);
+        b2 = findViewById(R.id.btn_two);
+        b3 = findViewById(R.id.btn_three);
+        b4 = findViewById(R.id.btn_four);
+        b5 = findViewById(R.id.btn_five);
+        b6 = findViewById(R.id.btn_six);
+        b7 = findViewById(R.id.btn_seven);
+        b8 = findViewById(R.id.btn_eight);
+        b9 = findViewById(R.id.btn_nine);
+        b0 = findViewById(R.id.btn_zero);
+
+        bdot = findViewById(R.id.btn_dot);
+        bcl = findViewById(R.id.btn_clear);
+        bplus = findViewById(R.id.btn_plus);
+        bminus = findViewById(R.id.btn_minus);
+        bmulti = findViewById(R.id.btn_multi);
+        bdiv = findViewById(R.id.btn_divide);
+        beql = findViewById(R.id.btn_eql);
+
+        ET_Result = findViewById(R.id.ET_Result);
+
+        // Number buttons
+        b1.setOnClickListener(v -> appendNumber("1"));
+        b2.setOnClickListener(v -> appendNumber("2"));
+        b3.setOnClickListener(v -> appendNumber("3"));
+        b4.setOnClickListener(v -> appendNumber("4"));
+        b5.setOnClickListener(v -> appendNumber("5"));
+        b6.setOnClickListener(v -> appendNumber("6"));
+        b7.setOnClickListener(v -> appendNumber("7"));
+        b8.setOnClickListener(v -> appendNumber("8"));
+        b9.setOnClickListener(v -> appendNumber("9"));
+        b0.setOnClickListener(v -> appendNumber("0"));
+
+        // Decimal button
+        bdot.setOnClickListener(v -> {
+
+            if (newInput) {
+                ET_Result.setText("");
+                newInput = false;
+            }
+
+            String text = ET_Result.getText().toString();
+
+            if (!text.contains(".")) {
+                if (text.isEmpty()) {
+                    ET_Result.setText("0.");
+                } else {
+                    ET_Result.append(".");
+                }
+            }
+        });
+
+        // Clear button
+        bcl.setOnClickListener(v -> {
+            ET_Result.setText("");
+            v1 = 0;
+            v2 = 0;
+            newInput = false;
+            resetOperators();
+        });
+
+        // Addition
+        bplus.setOnClickListener(v -> setOperator("+"));
+
+        // Subtraction
+        bminus.setOnClickListener(v -> setOperator("-"));
+
+        // Multiplication
+        bmulti.setOnClickListener(v -> setOperator("*"));
+
+        // Division
+        bdiv.setOnClickListener(v -> setOperator("/"));
+
+        // Equal button
+        beql.setOnClickListener(v -> calculate());
+    }
+
+    // Append numbers to the display
+    private void appendNumber(String number) {
+
+        if (newInput) {
+            ET_Result.setText("");
+            newInput = false;
+        }
+
+        ET_Result.append(number);
+    }
+
+    // Reset all arithmetic operators
+    private void resetOperators() {
+        add = false;
+        sub = false;
+        multi = false;
+        div = false;
+    }
+
+    // Store the first number and select operator
+    private void setOperator(String operator) {
+
+        String text = ET_Result.getText().toString();
+
+        if (text.isEmpty()) {
+            return;
+        }
+
+        try {
+            v1 = Float.parseFloat(text);
+
+            resetOperators();
+
+            switch (operator) {
+                case "+":
+                    add = true;
+                    break;
+
+                case "-":
+                    sub = true;
+                    break;
+
+                case "*":
+                    multi = true;
+                    break;
+
+                case "/":
+                    div = true;
+                    break;
+            }
+
+            ET_Result.setText("");
+            newInput = false;
+
+        } catch (NumberFormatException e) {
+            ET_Result.setText("Error");
+            resetOperators();
+            newInput = true;
+        }
+    }
+
+    // Perform calculation
+    private void calculate() {
+
+        String text = ET_Result.getText().toString();
+
+        if (text.isEmpty()) {
+            return;
+        }
+
+        if (!add && !sub && !multi && !div) {
+            return;
+        }
+
+        try {
+            v2 = Float.parseFloat(text);
+
+            float result = 0;
+
+            if (add) {
+                result = v1 + v2;
+            }
+            else if (sub) {
+                result = v1 - v2;
+            }
+            else if (multi) {
+                result = v1 * v2;
+            }
+            else if (div) {
+
+                if (v2 == 0) {
+                    ET_Result.setText("Error");
+                    resetOperators();
+                    newInput = true;
+                    return;
+                }
+
+                result = v1 / v2;
+            }
+
+            if (Float.isInfinite(result) || Float.isNaN(result)) {
+                ET_Result.setText("Error");
+            } else {
+                ET_Result.setText(String.valueOf(result));
+            }
+
+            resetOperators();
+            newInput = true;
+
+        } catch (NumberFormatException e) {
+            ET_Result.setText("Error");
+            resetOperators();
+            newInput = true;
+        }
+    }
+}
